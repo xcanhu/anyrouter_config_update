@@ -1,0 +1,8 @@
+{
+  "env": {
+    "HTTP_PROXY": "http://aixvpn:passXaixvpn@10.65.232.32:47890",
+    "HTTPS_PROXY": "http://aixvpn:passXaixvpn@10.65.232.32:47890",
+    "ANTHROPIC_BASE_URL": "https://pmpjfbhq.cn-nb1.rainapp.top",
+    "ANTHROPIC_AUTH_TOKEN": "sk-DtJuzuCXAJPv9AfM0i94KiC8OTuxCSIv4rWhD8LkCiGsvNKh"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "base_url_options": [
+    "https://pmpjfbhq.cn-nb1.rainapp.top",
+    "https://api.anthropic.com",
+    "https://api.openai.com",
+    "https://custom-api-1.example.com",
+    "https://custom-api-2.example.com"
+  ],
+  "auth_token_options": [
+    "sk-DtJuzuCXAJPv9AfM0i94KiC8OTuxCSIv4rWhD8LkCiGsvNKh",
+    "sk-ant-api-key-example-1",
+    "sk-ant-api-key-example-2",
+    "sk-openai-api-key-example",
+    "sk-custom-token-example"
+  ]
+}
